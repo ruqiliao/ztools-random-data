@@ -1,0 +1,43 @@
+{
+  "$schema": "node_modules/@ztools-center/ztools-api-types/resource/ztools.schema.json",
+  "name": "ztools-random-data",
+  "title": "随机数据插件",
+  "description": "随机数据插件，用于生成随机数据",
+  "author": "qy",
+  "version": "1.0.0",
+  "main": "index.html",
+  "preload": "preload.js",
+  "development": {
+    "main": "http://localhost:5173",
+    "preload": "preload.js"
+  },
+  "logo": "logo.png",
+  "pluginSetting": {
+    "height": 600
+  },
+  "features": [
+    {
+      "code": "setting",
+      "explain": "随机数据-设置",
+      "cmds": [
+        "设置",
+        "随机数据设置",
+        "setting"
+      ]
+    },
+    {
+      "code": "random-all",
+      "explain": "随机数据-全部指令，如果找不到指令可以点击这里",
+      "cmds": [
+        "随机数据全部指令",
+        "random-all"
+      ],
+      "mainPush": true
+    }
+  ],
+  "platform": [
+    "darwin",
+    "win32",
+    "linux"
+  ]
+}
