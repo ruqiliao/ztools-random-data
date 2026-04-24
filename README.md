@@ -6,10 +6,33 @@
 
 插件的目的是帮助开发和测试人员在开发阶段进行数据测试，所有内置规则产生的数据都是虚假的，只确保符合特定校验规则，并不是真实存在的。
 
+## 说明
+2026-04-24： 基于https://github.com/iamxiyang/utools-random-data 的 ztools插件改造，增加Mockjs，可在指令和变量中使用_mock(Mock.mock)和_mock_random(Mock.Random)
+```ts
+// 指令中使用
+${_mock_random.domain()}
+${_mock({
+        "object|2-4": {
+          "110000": "北京市",
+          "120000": "天津市",
+          "130000": "河北省",
+          "140000": "山西省"
+        }
+      })}
+// 变量中使用
+return _mock_random.domain();
+return _mock({
+        "object|2-4": {
+          "110000": "北京市",
+          "120000": "天津市",
+          "130000": "河北省",
+          "140000": "山西省"
+        }
+      });
+```
 ## 下载
 
-1. 直接在 zTools 插件中心搜索【随机生成虚假数据】找到插件直接下载安装使用。
-1. 访问 [插件应用市场](https://u.tools/plugins/detail/%E9%9A%8F%E6%9C%BA%E7%94%9F%E6%88%90%E8%99%9A%E5%81%87%E6%95%B0%E6%8D%AE/?c=zx4cb9cpfa) ，点击启动唤醒 zTools 然后下载安装使用。
+1. [releases](https://github.com/ruqiliao/ztools-random-data/releases)
 
 ## 使用
 
