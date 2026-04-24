@@ -7,6 +7,8 @@ const tips = `// 为了便于使用，内置了一些常用的库，具体用法
 // _random: random, //lodash.random 生成随机数
 // _sample: sample, //lodash.sample 从集合中获得一个随机元素。
 // _times: times, //lodash.times 调用 iteratee n 次，每次调用返回的结果存入到数组中
+// _mock: Mock.mock //模拟数据生成
+// _mock_random: Mock.Random //模拟数据生成
 // 正常的 JavaScript 代码都可以书写，最终需要 return，返回值将作为变量的值
 `
 

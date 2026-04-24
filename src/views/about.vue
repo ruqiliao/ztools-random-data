@@ -17,7 +17,7 @@
           </p>
         </section>
 
-                <section class="appreciation-section">
+    <!-- <section class="appreciation-section">
           <h3>赞赏作者</h3>
           <div class="link-cards">
             <div class="link-card appreciation-card" @click="showAppreciation = true">
@@ -31,7 +31,7 @@
               <el-icon class="arrow-icon"><ArrowRight /></el-icon>
             </div>
           </div>
-        </section>
+        </section> -->
         
         <section class="links-section">
           <h3>项目链接</h3>
@@ -77,7 +77,7 @@
       </el-dialog>
 
       <div class="about-footer">
-        <p>Made with ❤️ by <span class="author">iamxiyang</span></p>
+        <p>Made with ❤️ by <span class="author">iamxiyang</span>、 <span class="author">qy</span></p>
       </div>
     </div>
   </div>

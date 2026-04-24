@@ -4,6 +4,7 @@ import isequal from 'lodash.isequal'
 import random from 'lodash.random'
 import sample from 'lodash.sample'
 import times from 'lodash.times'
+import Mock from 'mockjs'
 
 export function evaluate(code: string, isTest: boolean = false) {
   const sandbox = {
@@ -19,6 +20,8 @@ export function evaluate(code: string, isTest: boolean = false) {
     _random: random,
     _sample: sample,
     _times: times,
+    _mock: Mock.mock,
+    _mock_random: Mock.Random,
   }
 
   if (isTest) {

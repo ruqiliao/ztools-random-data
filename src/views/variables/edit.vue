@@ -193,6 +193,8 @@
    - _times (v4.3.2, lodash 循环)
    - _clonedeep (v4.5.0, lodash 深拷贝)
    - _isequal (v4.5.0, lodash 相等判断)
+   - _mock (v1.1.0, Mock.mock 模拟数据生成)
+   - _mock_random (v1.1.0 Mock.Random 模拟数据生成)
 3. 只返回代码内容，不要包含 markdown 代码块标记，不要包含任何解释说明。
 4. 确保生成的代码可以产生用户描述的随机数据。`
 

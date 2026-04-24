@@ -39,4 +39,31 @@ export default [
       feature: false,
     },
   },
+  {
+    _id: 'cmd-random-doamin',
+    data: {
+      code: 'cmd-doamin',
+      explain: '随机生成域名-Mock.Random',
+      cmds: ['域名', 'domain'],
+      content: '${_mock_random.domain()}',
+      feature: false,
+    },
+  },
+  {
+    _id: 'cmd-mock-object',
+    data: {
+      code: 'cmd-object',
+      explain: '随机生成Object-Mock.object',
+      cmds: ['Mock', 'object'],
+      content: `\${_mock({
+        "object|2-4": {
+          "110000": "北京市",
+          "120000": "天津市",
+          "130000": "河北省",
+          "140000": "山西省"
+        }
+      })}`,
+      feature: false,
+    },
+  }
 ]

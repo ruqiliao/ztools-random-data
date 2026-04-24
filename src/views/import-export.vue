@@ -11,7 +11,7 @@
         </div>
         <div class="alert-body">
           <p>导入导出功能可以方便地在不同设备间同步 <strong>变量</strong> 和 <strong>指令</strong> 等插件数据。</p>
-          <p class="hint">如果您在多设备间使用，建议开启 ztools 会员的数据同步功能，体验更佳。</p>
+          <!-- <p class="hint">如果您在多设备间使用，建议开启 ztools 会员的数据同步功能，体验更佳。</p> -->
         </div>
       </div>
 
